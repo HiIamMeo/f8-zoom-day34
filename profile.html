@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><!-- đổi theo trang, vd: Counter --></title>
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- React 18 UMD -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- Babel để chạy JSX -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="tabs">
+      <a class="tab-btn" href="./index.html">Home</a>
+      <a class="tab-btn" href="./counter.html">1. Counter</a>
+      <a class="tab-btn" href="./todo.html">2. Todo</a>
+      <a class="tab-btn" href="./profile.html">3. Profile</a>
+      <a class="tab-btn" href="./products.html">4. Products</a>
+      <a class="tab-btn" href="./comments.html">5. Comments</a>
+      <a class="tab-btn" href="./weather.html">6. Weather</a>
+    </div>
+    <div id="root"></div>
+  </div>
+
+  <!-- đổi file JS theo từng trang -->
+  <script type="text/babel" src="./profile.js"></script>
+</body>
+</html>
